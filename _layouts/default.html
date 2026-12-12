@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: 'id' }}" data-theme="light">
+<head>
+  {% include header.html %}
+</head>
+<body class="page-body {% if page.body_class %}{{ page.body_class }}{% endif %}">
+  {% include navbar.html %}
+
+  <main id="main-content" class="main-content" tabindex="-1">
+    {{ content }}
+  </main>
+
+  {% include footer.html %}
+  {% include modal.html %}
+
+  <script src="{{ '/assets/js/modals.js' | relative_url }}" defer></script>
+  <script src="{{ '/assets/js/main.js' | relative_url }}" defer></script>
+  {% if page.include_charts %}
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js" defer></script>
+  <script src="{{ '/assets/js/charts.js' | relative_url }}" defer></script>
+  {% endif %}
+</body>
+</html>

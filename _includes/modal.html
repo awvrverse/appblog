@@ -1,0 +1,55 @@
+<!-- Global Accessible Modal System -->
+<div class="modal-backdrop" id="appModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true" hidden>
+  <div class="modal-dialog" role="document">
+    <div class="modal-header">
+      <div class="modal-title-wrap">
+        <span class="modal-badge" id="modalBadge" hidden></span>
+        <h2 class="modal-title" id="modalTitle">Informasi</h2>
+      </div>
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Tutup jendela popup">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <div class="modal-body" id="modalBody">
+      <!-- Konten dinamis diisi oleh modals.js -->
+    </div>
+    <div class="modal-footer" id="modalFooter">
+      <button type="button" class="btn btn-secondary" data-modal-close>Tutup</button>
+    </div>
+  </div>
+</div>
+
+<!-- Confirmation Action Modal -->
+<div class="modal-backdrop" id="confirmModal" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmMessage" aria-hidden="true" hidden>
+  <div class="modal-dialog modal-dialog-sm" role="document">
+    <div class="modal-header">
+      <h2 class="modal-title" id="confirmTitle">Konfirmasi Aksi</h2>
+      <button type="button" class="modal-close" id="confirmCloseBtn" aria-label="Batalkan dan tutup">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <div class="modal-body">
+      <p id="confirmMessage">Apakah Anda yakin ingin melanjutkan tindakan ini?</p>
+    </div>
+    <div class="modal-footer">
+      <button type="button" class="btn btn-ghost" id="confirmCancelBtn">Batal</button>
+      <button type="button" class="btn btn-primary" id="confirmAcceptBtn">Ya, Lanjutkan</button>
+    </div>
+  </div>
+</div>
+
+<!-- Form Input Modal (Digunakan untuk input cepat laporan atau catatan) -->
+<div class="modal-backdrop" id="formModal" role="dialog" aria-modal="true" aria-labelledby="formModalTitle" aria-hidden="true" hidden>
+  <div class="modal-dialog" role="document">
+    <div class="modal-header">
+      <h2 class="modal-title" id="formModalTitle">Input Data</h2>
+      <button type="button" class="modal-close" id="formModalCloseBtn" aria-label="Tutup formulir">
+        <span aria-hidden="true">&times;</span>
+      </button>
+    </div>
+    <div class="modal-body" id="formModalBody"></div>
+  </div>
+</div>
+
+<!-- Toast Notification Region -->
+<div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>

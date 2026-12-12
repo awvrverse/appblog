@@ -1,0 +1,62 @@
+title: "Nusantara Karya Mandiri"
+tagline: "Transparansi, Inovasi, dan Kolaborasi untuk Kemajuan Bersama"
+description: >-
+  Portal resmi Yayasan Nusantara Karya Mandiri — pusat informasi organisasi,
+  pengumuman, artikel publik, struktur organisasi, pencatatan laporan, dan
+  laporan keuangan terperinci secara transparan.
+baseurl: "/appblog"
+url: "https://awvrverse.github.io"
+lang: "id"
+
+organization:
+  name: "Nusantara Karya Mandiri"
+  short_name: "NKM"
+  founded: 2018
+  email: "sekretariat@nusantarakarya.or.id"
+  phone: "+62 21 5550 8420"
+  whatsapp: "+62 811 9000 8420"
+  address: "Jl. Jenderal Sudirman Kav. 52-53, Senayan, Kebayoran Baru, Jakarta Selatan 12190"
+  hours: "Senin - Jumat, 08:30 - 17:00 WIB"
+
+# Build settings
+markdown: kramdown
+highlighter: rouge
+permalink: /blog/:year/:month/:day/:title/
+
+# Plugins (kompatibel dengan GitHub Pages)
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Collections
+collections:
+  announcements:
+    output: true
+  reports:
+    output: false
+
+# Defaults
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "default"
+  - scope:
+      path: "_posts"
+    values:
+      layout: "post"
+      author: "Tim Redaksi NKM"
+  - scope:
+      path: "pages"
+    values:
+      layout: "page"
+
+# Exclude from build
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - scripts/
+  - node_modules/
+  - vendor/

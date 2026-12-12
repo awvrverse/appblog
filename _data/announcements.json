@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ANN-2026-001",
+    "title": "Pemberitahuan Darurat: Pemeliharaan Server & Portal Pelaporan Akhir Tahun",
+    "date": "2026-12-10",
+    "category": "darurat",
+    "is_new": true,
+    "author": "Divisi Teknologi & Infrastruktur",
+    "summary": "Portal internal pencatatan laporan akan mengalami pemeliharaan terjadwal pada 14 Desember 2026 pukul 22.00 - 02.00 WIB.",
+    "content": "Dalam rangka peningkatan keamanan sistem dan pencadangan basis data tahunan, seluruh layanan portal internal dan sinkronisasi lampiran laporan akan dihentikan sementara pada Minggu, 14 Desember 2026 pukul 22.00 WIB hingga Senin, 15 Desember 2026 pukul 02.00 WIB.\n\nSelama masa pemeliharaan berlangsung, pengguna tetap dapat menyusun draf laporan secara lokal melalui browser dan melakukan ekspor CSV/PDF. Mohon pastikan seluruh berkas penting telah disimpan sebelum jadwal tersebut.",
+    "attachment": "SOP-Pemeliharaan-Sistem-Q4-2026.pdf"
+  },
+  {
+    "id": "ANN-2026-002",
+    "title": "Publikasi Rencana Anggaran & Rapat Pleno Evaluasi Tahunan 2026",
+    "date": "2026-12-06",
+    "category": "penting",
+    "is_new": true,
+    "author": "Sekretariat Jenderal NKM",
+    "summary": "Undangan resmi rapat pleno evaluasi kinerja tahun 2026 dan pemaparan draf RAPB tahun anggaran 2027 bagi seluruh kepala divisi.",
+    "content": "Sekretariat Jenderal mengundang seluruh jajaran pengurus, kepala divisi, dan koordinator wilayah untuk menghadiri Rapat Pleno Evaluasi Tahunan 2026 yang akan dilaksanakan pada:\n\n• Hari/Tanggal: Kamis, 18 Desember 2026\n• Waktu: 09.00 - 15.30 WIB\n• Lokasi: Aula Nusantara Lt. 3, Jakarta Selatan (serta Zoom Hybrid)\n\nSetiap divisi diwajibkan mengunggah laporan realisasi program paling lambat 15 Desember 2026 melalui menu Pencatatan Laporan.",
+    "attachment": "Agenda-Rapat-Pleno-2026.pdf"
+  },
+  {
+    "id": "ANN-2026-003",
+    "title": "Pembukaan Pengajuan Hibah Riset & Pemberdayaan Komunitas Gelombang II",
+    "date": "2026-11-28",
+    "category": "penting",
+    "is_new": true,
+    "author": "Divisi Program & Kemitraan",
+    "summary": "Pendaftaran proposal program kolaborasi komunitas dibuka mulai 1 Desember hingga 31 Desember 2026 dengan total alokasi dana Rp 450 juta.",
+    "content": "Yayasan Nusantara Karya Mandiri kembali membuka kesempatan kolaborasi bagi komunitas lokal, akademisi, dan lembaga swadaya masyarakat untuk mengajukan proposal program pemberdayaan berbasis teknologi dan literasi keuangan.\n\nProposal terpilih akan mendapatkan pendanaan mulai dari Rp 25.000.000 hingga Rp 75.000.000 per inisiatif, disertai pendampingan teknis selama 6 bulan penuh. Panduan lengkap dan format RAB dapat diminta melalui sekretariat.",
+    "attachment": "Panduan-Hibah-Gelombang-II.pdf"
+  },
+  {
+    "id": "ANN-2026-004",
+    "title": "Laporan Audit Keuangan Triwulan III 2026 Telah Terbit",
+    "date": "2026-11-12",
+    "category": "umum",
+    "is_new": false,
+    "author": "Komite Audit & Keuangan",
+    "summary": "Hasil peninjauan audit internal untuk periode Juli - September 2026 memperoleh opini Wajar Tanpa Pengecualian (WTP).",
+    "content": "Komite Audit Independen telah menyelesaikan pemeriksaan berkala terhadap seluruh transaksi kas masuk, kas keluar, dan bukti pertanggungjawaban kegiatan untuk Triwulan III (Juli - September 2026).\n\nRingkasan arus kas, rasio efisiensi operasional, serta bukti transaksi telah dipublikasikan pada halaman Laporan Keuangan Terperinci sebagai wujud komitmen transparansi publik organisasi.",
+    "attachment": "Ringkasan-Audit-Q3-2026.pdf"
+  },
+  {
+    "id": "ANN-2026-005",
+    "title": "Jadwal Layanan Sekretariat Menjelang Libur Akhir Tahun",
+    "date": "2026-10-25",
+    "category": "umum",
+    "is_new": false,
+    "author": "Biro Administrasi & Umum",
+    "summary": "Penyesuaian jam layanan tatap muka dan korespondensi surat menyurat selama periode akhir Desember 2026.",
+    "content": "Layanan tatap muka di kantor sekretariat Jakarta Selatan akan beroperasi dengan jam kerja normal hingga 23 Desember 2026. Pada tanggal 24 - 31 Desember 2026, layanan administrasi dialihkan ke mode daring melalui email resmi dan WhatsApp hotline pada pukul 09.00 - 14.00 WIB.",
+    "attachment": null
+  },
+  {
+    "id": "ANN-2026-006",
+    "title": "Pembaruan Kebijakan Keamanan Data & Perlindungan Pelapor",
+    "date": "2026-09-18",
+    "category": "penting",
+    "is_new": false,
+    "author": "Divisi Tata Kelola & Kepatuhan",
+    "summary": "Penerapan standar enkripsi dokumen lampiran dan mekanisme anonimitas opsional pada modul Pencatatan Laporan.",
+    "content": "Mulai 1 Oktober 2026, seluruh pelaporan insiden operasional dan pengaduan internal dilindungi oleh kebijakan kerahasiaan baru. Pelapor berhak memantau riwayat perubahan status laporan secara real-time melalui nomor tiket laporan masing-masing.",
+    "attachment": "Kebijakan-Privasi-Pelapor-2026.pdf"
+  }
+]

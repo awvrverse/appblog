@@ -1,0 +1,85 @@
+---
+layout: default
+body_class: post-page
+---
+{% include breadcrumb.html %}
+
+<article class="post-article" itemscope itemtype="https://schema.org/BlogPosting">
+  <header class="post-header">
+    <div class="container container-narrow">
+      <div class="post-meta-top">
+        {% if page.categories %}
+        <div class="post-categories">
+          {% for category in page.categories %}
+          <a href="{{ '/blog/' | relative_url }}?category={{ category | url_encode }}" class="badge badge-primary">{{ category }}</a>
+          {% endfor %}
+        </div>
+        {% endif %}
+        <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished" class="post-date">
+          {{ page.date | date: "%d %B %Y" }}
+        </time>
+        {% assign words = content | number_of_words %}
+        {% assign read_time = words | divided_by: 180 | plus: 1 %}
+        <span class="post-read-time">&bull; {{ read_time }} menit baca</span>
+      </div>
+
+      <h1 class="post-title" itemprop="headline">{{ page.title }}</h1>
+
+      <div class="post-author-bar">
+        <div class="author-avatar-chip">{{ page.author | default: site.organization.name | slice: 0, 2 | upcase }}</div>
+        <div>
+          <span class="author-name" itemprop="author">{{ page.author | default: site.organization.name }}</span>
+          <span class="author-role">{{ page.author_role | default: "Tim Publikasi & Riset NKM" }}</span>
+        </div>
+      </div>
+
+      {% if page.image %}
+      <figure class="post-featured-image">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.title | escape }}" loading="lazy" itemprop="image">
+      </figure>
+      {% endif %}
+    </div>
+  </header>
+
+  <div class="container container-narrow">
+    <div class="post-content prose" itemprop="articleBody">
+      {{ content }}
+    </div>
+
+    {% if page.tags and page.tags.size > 0 %}
+    <div class="post-tags-bar">
+      <span class="tags-label">Tag:</span>
+      {% for tag in page.tags %}
+      <a href="{{ '/blog/' | relative_url }}?tag={{ tag | url_encode }}" class="tag-pill">#{{ tag }}</a>
+      {% endfor %}
+    </div>
+    {% endif %}
+
+    <div class="post-share-bar card">
+      <span>Bagikan artikel ini:</span>
+      <div class="share-buttons">
+        <button type="button" class="btn btn-outline btn-sm" id="copyPostLinkBtn" data-url="{{ page.url | absolute_url }}">Salin Tautan</button>
+        <a class="btn btn-outline btn-sm" href="https://twitter.com/intent/tweet?text={{ page.title | url_encode }}&url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener noreferrer">X / Twitter</a>
+        <a class="btn btn-outline btn-sm" href="https://www.linkedin.com/sharing/share-offsite/?url={{ page.url | absolute_url | url_encode }}" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+
+    <nav class="post-pagination" aria-label="Navigasi Artikel">
+      {% if page.previous.url %}
+      <a class="post-nav-card prev" href="{{ page.previous.url | relative_url }}">
+        <span class="nav-label">&larr; Artikel Sebelumnya</span>
+        <strong>{{ page.previous.title }}</strong>
+      </a>
+      {% else %}
+      <div></div>
+      {% endif %}
+
+      {% if page.next.url %}
+      <a class="post-nav-card next" href="{{ page.next.url | relative_url }}">
+        <span class="nav-label">Artikel Berikutnya &rarr;</span>
+        <strong>{{ page.next.title }}</strong>
+      </a>
+      {% endif %}
+    </nav>
+  </div>
+</article>

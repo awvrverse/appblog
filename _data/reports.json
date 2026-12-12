@@ -1,0 +1,137 @@
+[
+  {
+    "id": "LAP-2026-014",
+    "date": "2026-12-08",
+    "type": "Operasional",
+    "title": "Evaluasi Kelayakan Infrastruktur Ruang Pelatihan Regional Bandung",
+    "description": "Pengecekan jaringan internet, perangkat proyektor, dan kapasitas ruang pelatihan untuk workshop literasi digital Januari 2027.",
+    "reporter": "Fajar Nugroho",
+    "attachment_name": "checklist-sarpras-bandung.pdf",
+    "attachment_size": "1.2 MB",
+    "status": "selesai",
+    "history": [
+      {
+        "timestamp": "2026-12-08 09:15",
+        "from": "Baru",
+        "to": "pending",
+        "actor": "Fajar Nugroho",
+        "note": "Laporan hasil survei lokasi dikirim ke sekretariat."
+      },
+      {
+        "timestamp": "2026-12-08 14:30",
+        "from": "pending",
+        "to": "proses",
+        "actor": "Adi Pratama",
+        "note": "Verifikasi spesifikasi perangkat teknis sedang ditinjau."
+      },
+      {
+        "timestamp": "2026-12-09 16:45",
+        "from": "proses",
+        "to": "selesai",
+        "actor": "Siti Rahmawati",
+        "note": "Lokasi dinyatakan layak dan disetujui untuk jadwal Januari."
+      }
+    ]
+  },
+  {
+    "id": "LAP-2026-013",
+    "date": "2026-12-05",
+    "type": "Keuangan",
+    "title": "Rekonsiliasi Dana Hibah Program Literasi Wilayah Timur",
+    "description": "Penyesuaian bukti pengeluaran tahap II untuk 4 komunitas mitra di Kupang dan Ambon sebelum pencairan termin akhir.",
+    "reporter": "Maya Putri Lestari",
+    "attachment_name": "rekonsiliasi-hibah-timur.xlsx",
+    "attachment_size": "640 KB",
+    "status": "proses",
+    "history": [
+      {
+        "timestamp": "2026-12-05 10:00",
+        "from": "Baru",
+        "to": "pending",
+        "actor": "Maya Putri Lestari",
+        "note": "Berkas rekonsiliasi awal diunggah untuk validasi."
+      },
+      {
+        "timestamp": "2026-12-06 11:20",
+        "from": "pending",
+        "to": "proses",
+        "actor": "Budi Santoso",
+        "note": "Menunggu konfirmasi dua kuitansi transportasi lokal mitra Ambon."
+      }
+    ]
+  },
+  {
+    "id": "LAP-2026-012",
+    "date": "2026-12-02",
+    "type": "Kegiatan",
+    "title": "Laporan Pelaksanaan Simposium Tata Kelola Organisasi Terbuka 2026",
+    "description": "Dokumentasi kegiatan, daftar hadir 185 peserta luring/daring, serta ringkasan rekomendasi kebijakan dari para narasumber.",
+    "reporter": "Rina Kusumawati",
+    "attachment_name": "notulensi-simposium-2026.pdf",
+    "attachment_size": "2.8 MB",
+    "status": "selesai",
+    "history": [
+      {
+        "timestamp": "2026-12-02 17:10",
+        "from": "Baru",
+        "to": "pending",
+        "actor": "Rina Kusumawati",
+        "note": "Laporan akhir acara diserahkan."
+      },
+      {
+        "timestamp": "2026-12-03 10:05",
+        "from": "pending",
+        "to": "selesai",
+        "actor": "Dr. Hendra Wijaya",
+        "note": "Laporan diterima dan diteruskan ke tim publikasi."
+      }
+    ]
+  },
+  {
+    "id": "LAP-2026-011",
+    "date": "2026-11-26",
+    "type": "Insiden",
+    "title": "Gangguan Sinkronisasi Formulir Pendaftaran Mitra Daerah",
+    "description": "Terjadi keterlambatan pengiriman notifikasi email konfirmasi pada formulir pendaftaran hibah selama 45 menit akibat limit API.",
+    "reporter": "Adi Pratama",
+    "attachment_name": "log-insiden-api-nov26.txt",
+    "attachment_size": "128 KB",
+    "status": "selesai",
+    "history": [
+      {
+        "timestamp": "2026-11-26 13:20",
+        "from": "Baru",
+        "to": "proses",
+        "actor": "Adi Pratama",
+        "note": "Investigasi antrean worker dan peningkatan kuota SMTP."
+      },
+      {
+        "timestamp": "2026-11-26 15:00",
+        "from": "proses",
+        "to": "selesai",
+        "actor": "Adi Pratama",
+        "note": "Antrean email kembali normal dan seluruh pendaftar terkonfirmasi."
+      }
+    ]
+  },
+  {
+    "id": "LAP-2026-010",
+    "date": "2026-11-19",
+    "type": "Audit",
+    "title": "Pemeriksaan Kepatuhan Arsip Kontrak Kemitraan Tahun 2026",
+    "description": "Review kelengkapan tanda tangan digital dan klausul transparansi pada 16 perjanjian kerja sama mitra strategis.",
+    "reporter": "Siti Rahmawati",
+    "attachment_name": "matriks-audit-kontrak.pdf",
+    "attachment_size": "980 KB",
+    "status": "pending",
+    "history": [
+      {
+        "timestamp": "2026-11-19 15:40",
+        "from": "Baru",
+        "to": "pending",
+        "actor": "Siti Rahmawati",
+        "note": "Menunggu jadwal verifikasi bersama Komite Audit."
+      }
+    ]
+  }
+]

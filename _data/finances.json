@@ -1,0 +1,271 @@
+{
+  "currency": "IDR",
+  "fiscal_year": 2026,
+  "opening_balance": 350000000,
+  "transactions": [
+    {
+      "id": "TRX-2026-001",
+      "date": "2026-01-12",
+      "description": "Hibah Operasional Awal Tahun Mitra Strategis Nusantara",
+      "type": "pemasukan",
+      "category": "Hibah & Donasi",
+      "amount": 420000000,
+      "receipt_ref": "KW-2026-0101",
+      "receipt_file": "Bukti Transfer Bank Mandiri #KW-2026-0101",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-002",
+      "date": "2026-01-25",
+      "description": "Belanja Operasional Sekretariat & Utilitas Januari",
+      "type": "pengeluaran",
+      "category": "Operasional",
+      "amount": 68500000,
+      "receipt_ref": "INV-2026-0118",
+      "receipt_file": "Faktur Operasional Kantor #INV-2026-0118",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-003",
+      "date": "2026-02-09",
+      "description": "Penyaluran Dana Program Pemberdayaan UMKM Jawa Tengah",
+      "type": "pengeluaran",
+      "category": "Program Sosial",
+      "amount": 145000000,
+      "receipt_ref": "BKK-2026-0204",
+      "receipt_file": "Berita Acara Serah Terima #BKK-2026-0204",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-004",
+      "date": "2026-02-20",
+      "description": "Pendapatan Kontrak Riset Tata Kelola Sektor Publik",
+      "type": "pemasukan",
+      "category": "Kemitraan Riset",
+      "amount": 165000000,
+      "receipt_ref": "KW-2026-0219",
+      "receipt_file": "Invoice Lunas Kemitraan #KW-2026-0219",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-005",
+      "date": "2026-03-14",
+      "description": "Pembaruan Infrastruktur Cloud & Keamanan Portal Terbuka",
+      "type": "pengeluaran",
+      "category": "Infrastruktur IT",
+      "amount": 54000000,
+      "receipt_ref": "INV-2026-0309",
+      "receipt_file": "Faktur Layanan Cloud Q1 #INV-2026-0309",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-006",
+      "date": "2026-03-27",
+      "description": "Donasi Publik Kampanye Literasi Keuangan Kuartal I",
+      "type": "pemasukan",
+      "category": "Donasi Publik",
+      "amount": 95000000,
+      "receipt_ref": "KW-2026-0322",
+      "receipt_file": "Rekapitulasi Donasi Terverifikasi Q1",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-007",
+      "date": "2026-04-08",
+      "description": "Pelatihan Kapasitas 45 Pengelola Komunitas Wilayah Barat",
+      "type": "pengeluaran",
+      "category": "Pelatihan SDM",
+      "amount": 88000000,
+      "receipt_ref": "BKK-2026-0403",
+      "receipt_file": "LPJ Workshop Regional Barat #BKK-2026-0403",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-008",
+      "date": "2026-04-22",
+      "description": "Pendanaan Hibah Kolaborasi Pendidikan Digital Q2",
+      "type": "pemasukan",
+      "category": "Hibah & Donasi",
+      "amount": 310000000,
+      "receipt_ref": "KW-2026-0415",
+      "receipt_file": "Surat Pencairan Hibah Tahap II",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-009",
+      "date": "2026-05-15",
+      "description": "Riset Lapangan & Penerbitan Indeks Transparansi Daerah",
+      "type": "pengeluaran",
+      "category": "Riset & Publikasi",
+      "amount": 96000000,
+      "receipt_ref": "BKK-2026-0511",
+      "receipt_file": "Kuitansi Tim Peneliti #BKK-2026-0511",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-010",
+      "date": "2026-05-28",
+      "description": "Operasional Kantor & Gaji Tim Inti Mei 2026",
+      "type": "pengeluaran",
+      "category": "Operasional",
+      "amount": 74500000,
+      "receipt_ref": "BKK-2026-0529",
+      "receipt_file": "Daftar Penggajian Tervalidasi Mei",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-011",
+      "date": "2026-06-11",
+      "description": "Kontribusi Kemitraan Forum Inovasi Sosial Nasional",
+      "type": "pemasukan",
+      "category": "Kemitraan Riset",
+      "amount": 180000000,
+      "receipt_ref": "KW-2026-0608",
+      "receipt_file": "Bukti Setoran Mitra #KW-2026-0608",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-012",
+      "date": "2026-06-24",
+      "description": "Implementasi Program Beasiswa & Perangkat Sekolah Desa",
+      "type": "pengeluaran",
+      "category": "Program Sosial",
+      "amount": 162000000,
+      "receipt_ref": "BKK-2026-0621",
+      "receipt_file": "Dokumentasi Penyaluran Beasiswa #BKK-2026-0621",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-013",
+      "date": "2026-07-10",
+      "description": "Hibah Dukungan Infrastruktur Digital Komunitas Q3",
+      "type": "pemasukan",
+      "category": "Hibah & Donasi",
+      "amount": 275000000,
+      "receipt_ref": "KW-2026-0705",
+      "receipt_file": "Konfirmasi Dana Masuk #KW-2026-0705",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-014",
+      "date": "2026-07-23",
+      "description": "Pengadaan Sistem Pelaporan & Dashboard Keterbukaan",
+      "type": "pengeluaran",
+      "category": "Infrastruktur IT",
+      "amount": 63000000,
+      "receipt_ref": "INV-2026-0719",
+      "receipt_file": "Faktur Pengembangan Sistem #INV-2026-0719",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-015",
+      "date": "2026-08-14",
+      "description": "Pelaksanaan Program Pemberdayaan Wilayah Timur Tahap I",
+      "type": "pengeluaran",
+      "category": "Program Sosial",
+      "amount": 158000000,
+      "receipt_ref": "BKK-2026-0812",
+      "receipt_file": "LPJ Wilayah Timur Tahap I #BKK-2026-0812",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-016",
+      "date": "2026-08-29",
+      "description": "Donasi Publik & Dukungan Filantropi Kemerdekaan",
+      "type": "pemasukan",
+      "category": "Donasi Publik",
+      "amount": 140000000,
+      "receipt_ref": "KW-2026-0825",
+      "receipt_file": "Rekap Donasi Agustus #KW-2026-0825",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-017",
+      "date": "2026-09-12",
+      "description": "Biaya Audit Independen & Publikasi Laporan Tengah Tahun",
+      "type": "pengeluaran",
+      "category": "Riset & Publikasi",
+      "amount": 48000000,
+      "receipt_ref": "INV-2026-0907",
+      "receipt_file": "Faktur Kantor Akuntan Publik #INV-2026-0907",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-018",
+      "date": "2026-09-25",
+      "description": "Operasional Sekretariat & Administrasi Triwulan III",
+      "type": "pengeluaran",
+      "category": "Operasional",
+      "amount": 72000000,
+      "receipt_ref": "BKK-2026-0920",
+      "receipt_file": "Rekap Kas Operasional Sept #BKK-2026-0920",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-019",
+      "date": "2026-10-08",
+      "description": "Pencairan Hibah Gelombang II & Dukungan Simposium",
+      "type": "pemasukan",
+      "category": "Hibah & Donasi",
+      "amount": 390000000,
+      "receipt_ref": "KW-2026-1003",
+      "receipt_file": "Bukti Transfer Hibah Q4 #KW-2026-1003",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-020",
+      "date": "2026-10-21",
+      "description": "Pelatihan SDM & Sertifikasi Manajer Proyek Sosial",
+      "type": "pengeluaran",
+      "category": "Pelatihan SDM",
+      "amount": 67500000,
+      "receipt_ref": "BKK-2026-1018",
+      "receipt_file": "Sertifikat & Kwitansi Pelatihan #BKK-2026-1018",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-021",
+      "date": "2026-11-11",
+      "description": "Pendapatan Lisensi Modul Edukasi & Riset Terapan",
+      "type": "pemasukan",
+      "category": "Kemitraan Riset",
+      "amount": 210000000,
+      "receipt_ref": "KW-2026-1109",
+      "receipt_file": "Invoice Pembayaran Mitra #KW-2026-1109",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-022",
+      "date": "2026-11-24",
+      "description": "Penyaluran Bantuan Program Komunitas Wilayah Timur Tahap II",
+      "type": "pengeluaran",
+      "category": "Program Sosial",
+      "amount": 185000000,
+      "receipt_ref": "BKK-2026-1122",
+      "receipt_file": "Berita Acara Penyaluran #BKK-2026-1122",
+      "verified_by": "Budi Santoso"
+    },
+    {
+      "id": "TRX-2026-023",
+      "date": "2026-12-02",
+      "description": "Penyelenggaraan Simposium Tata Kelola Organisasi Terbuka 2026",
+      "type": "pengeluaran",
+      "category": "Riset & Publikasi",
+      "amount": 79000000,
+      "receipt_ref": "BKK-2026-1201",
+      "receipt_file": "LPJ Simposium Nasional #BKK-2026-1201",
+      "verified_by": "Maya Putri Lestari"
+    },
+    {
+      "id": "TRX-2026-024",
+      "date": "2026-12-09",
+      "description": "Donasi Akhir Tahun & Penutupan Program Kemitraan 2026",
+      "type": "pemasukan",
+      "category": "Donasi Publik",
+      "amount": 155000000,
+      "receipt_ref": "KW-2026-1208",
+      "receipt_file": "Rekapitulasi Donasi Desember #KW-2026-1208",
+      "verified_by": "Budi Santoso"
+    }
+  ]
+}

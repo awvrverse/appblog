@@ -1,0 +1,121 @@
+[
+  {
+    "id": "ORG-01",
+    "name": "Dr. Hendra Wijaya, M.Sc.",
+    "role": "Ketua Pembina & Direktur Utama",
+    "division": "Dewan Pimpinan",
+    "level": 1,
+    "parent_id": null,
+    "email": "hendra.wijaya@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8421",
+    "photo": "/assets/images/avatar-1.svg",
+    "bio": "Memimpin arah strategis organisasi, tata kelola jangka panjang, serta kemitraan kelembagaan nasional dan internasional sejak 2018.",
+    "responsibilities": [
+      "Menetapkan visi strategis dan rencana kerja jangka panjang (5 tahunan)",
+      "Mengawasi kepatuhan tata kelola dan akuntabilitas publik",
+      "Menyetujui anggaran tahunan dan alokasi hibah strategis"
+    ]
+  },
+  {
+    "id": "ORG-02",
+    "name": "Siti Rahmawati, S.E., M.B.A.",
+    "role": "Sekretaris Jenderal",
+    "division": "Sekretariat & Tata Kelola",
+    "level": 2,
+    "parent_id": "ORG-01",
+    "email": "siti.rahmawati@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8422",
+    "photo": "/assets/images/avatar-2.svg",
+    "bio": "Berpengalaman 12 tahun di bidang manajemen organisasi nirlaba, administrasi legal, dan koordinasi lintas divisi.",
+    "responsibilities": [
+      "Mengelola administrasi kesekretariatan dan legalitas organisasi",
+      "Mengkoordinasikan rapat pleno serta penerbitan pengumuman resmi",
+      "Mengawasi sistem pencatatan laporan dan arsip dokumen"
+    ]
+  },
+  {
+    "id": "ORG-03",
+    "name": "Budi Santoso, Ak., CA.",
+    "role": "Direktur Keuangan & Audit",
+    "division": "Keuangan & Kepatuhan",
+    "level": 2,
+    "parent_id": "ORG-01",
+    "email": "budi.santoso@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8423",
+    "photo": "/assets/images/avatar-3.svg",
+    "bio": "Akuntan beregister negara dengan spesialisasi pelaporan keuangan transparan (ISAK 35) dan manajemen risiko anggaran.",
+    "responsibilities": [
+      "Menyusun laporan keuangan bulanan, triwulanan, dan tahunan",
+      "Memverifikasi seluruh bukti transaksi dan pencairan dana program",
+      "Memfasilitasi audit eksternal dan keterbukaan informasi fiskal"
+    ]
+  },
+  {
+    "id": "ORG-04",
+    "name": "Rina Kusumawati, S.Sos., M.Si.",
+    "role": "Direktur Program & Kemitraan",
+    "division": "Program & Komunitas",
+    "level": 2,
+    "parent_id": "ORG-01",
+    "email": "rina.kusuma@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8424",
+    "photo": "/assets/images/avatar-4.svg",
+    "bio": "Praktisi pemberdayaan masyarakat dan desain program sosial berbasis data dampak terukur di 18 provinsi Indonesia.",
+    "responsibilities": [
+      "Merancang dan mengeksekusi program pemberdayaan masyarakat",
+      "Membangun jejaring kemitraan strategis dengan mitra donor dan daerah",
+      "Mengevaluasi capaian indikator kinerja utama (KPI) program"
+    ]
+  },
+  {
+    "id": "ORG-05",
+    "name": "Adi Pratama, S.Kom.",
+    "role": "Kepala Divisi Teknologi & Publikasi",
+    "division": "Teknologi & Media",
+    "level": 3,
+    "parent_id": "ORG-02",
+    "email": "adi.pratama@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8425",
+    "photo": "/assets/images/avatar-5.svg",
+    "bio": "Arsitek sistem informasi terbuka dan pengelola infrastruktur digital portal transparansi organisasi.",
+    "responsibilities": [
+      "Mengelola portal web, repositori data terbuka, dan keamanan informasi",
+      "Mengembangkan sistem pelaporan digital dan visualisasi data",
+      "Mendukung publikasi artikel, dokumentasi, dan materi edukasi"
+    ]
+  },
+  {
+    "id": "ORG-06",
+    "name": "Maya Putri Lestari, S.E.",
+    "role": "Kepala Bagian Perbendaharaan",
+    "division": "Keuangan & Kepatuhan",
+    "level": 3,
+    "parent_id": "ORG-03",
+    "email": "maya.lestari@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8426",
+    "photo": "/assets/images/avatar-6.svg",
+    "bio": "Mengelola arus kas harian, rekonsiliasi bank, dan validasi kuitansi operasional di seluruh unit kerja.",
+    "responsibilities": [
+      "Melakukan pencatatan transaksi harian masuk dan keluar",
+      "Mengarsipkan bukti transaksi digital dan fisik secara terstruktur",
+      "Menyiapkan proyeksi arus kas bulanan untuk pimpinan"
+    ]
+  },
+  {
+    "id": "ORG-07",
+    "name": "Fajar Nugroho, S.T.",
+    "role": "Koordinator Lapangan & Riset",
+    "division": "Program & Komunitas",
+    "level": 3,
+    "parent_id": "ORG-04",
+    "email": "fajar.nugroho@nusantarakarya.or.id",
+    "phone": "+62 21 5550 8427",
+    "photo": "/assets/images/avatar-7.svg",
+    "bio": "Memimpin tim survei lapangan, pendampingan komunitas mitra, serta penyusunan laporan dampak kegiatan.",
+    "responsibilities": [
+      "Mengawasi pelaksanaan proyek lapangan di wilayah binaan",
+      "Mengumpulkan data evaluasi dan studi kasus penerima manfaat",
+      "Melaporkan temuan operasional secara berkala kepada direksi"
+    ]
+  }
+]

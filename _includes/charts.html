@@ -1,0 +1,45 @@
+<section class="charts-dashboard" aria-label="Grafik Visualisasi Keuangan">
+  <div class="charts-grid">
+    <article class="card chart-card chart-card-wide">
+      <div class="chart-card-header">
+        <div>
+          <h3>Tren Pemasukan vs Pengeluaran</h3>
+          <p class="text-muted">Perbandingan arus kas berdasarkan periode yang dipilih</p>
+        </div>
+        <span class="badge badge-info" id="lineChartBadge">Arus Kas</span>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-loading" id="lineChartLoading" aria-hidden="true">Memuat grafik...</div>
+        <canvas id="incomeExpenseLineChart" aria-label="Grafik garis pemasukan vs pengeluaran" role="img"></canvas>
+      </div>
+    </article>
+
+    <article class="card chart-card">
+      <div class="chart-card-header">
+        <div>
+          <h3>Alokasi Anggaran</h3>
+          <p class="text-muted">Distribusi pengeluaran per pos program</p>
+        </div>
+        <span class="badge badge-accent">Proporsi</span>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-loading" id="pieChartLoading" aria-hidden="true">Memuat grafik...</div>
+        <canvas id="budgetAllocationPieChart" aria-label="Grafik pie alokasi anggaran" role="img"></canvas>
+      </div>
+    </article>
+
+    <article class="card chart-card">
+      <div class="chart-card-header">
+        <div>
+          <h3>Perbandingan Bulanan</h3>
+          <p class="text-muted">Surplus dan realisasi anggaran per periode</p>
+        </div>
+        <span class="badge badge-success">Komparasi</span>
+      </div>
+      <div class="chart-wrapper">
+        <div class="chart-loading" id="barChartLoading" aria-hidden="true">Memuat grafik...</div>
+        <canvas id="monthlyComparisonBarChart" aria-label="Grafik batang perbandingan bulanan" role="img"></canvas>
+      </div>
+    </article>
+  </div>
+</section>

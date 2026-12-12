@@ -1,0 +1,24 @@
+{% unless page.url == '/' %}
+<nav class="breadcrumb-bar" aria-label="Breadcrumb">
+  <div class="container">
+    <ol class="breadcrumb">
+      <li class="breadcrumb-item">
+        <a href="{{ '/' | relative_url }}">Beranda</a>
+      </li>
+      {% if page.layout == 'post' %}
+      <li class="breadcrumb-item">
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+      </li>
+      {% endif %}
+      {% if page.parent_title and page.parent_url %}
+      <li class="breadcrumb-item">
+        <a href="{{ page.parent_url | relative_url }}">{{ page.parent_title }}</a>
+      </li>
+      {% endif %}
+      <li class="breadcrumb-item active" aria-current="page">
+        <span>{{ page.title }}</span>
+      </li>
+    </ol>
+  </div>
+</nav>
+{% endunless %}

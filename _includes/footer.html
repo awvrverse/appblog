@@ -1,0 +1,63 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-col">
+        <a href="{{ '/' | relative_url }}" class="footer-logo-link">
+          <img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="Logo {{ site.organization.short_name }}" width="36" height="36" loading="lazy">
+          <span>{{ site.organization.name }}</span>
+        </a>
+        <p class="footer-desc">{{ site.description }}</p>
+        <div class="social-links" aria-label="Media Sosial Organisasi">
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-btn">GH</a>
+          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-btn">IN</a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="social-btn">IG</a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="social-btn">YT</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">Navigasi Cepat</h3>
+        <ul class="footer-links">
+          <li><a href="{{ '/' | relative_url }}">Beranda</a></li>
+          <li><a href="{{ '/about/' | relative_url }}">Tentang Kami</a></li>
+          <li><a href="{{ '/announcements/' | relative_url }}">Pengumuman Resmi</a></li>
+          <li><a href="{{ '/blog/' | relative_url }}">Artikel &amp; Publikasi</a></li>
+          <li><a href="{{ '/structure/' | relative_url }}">Struktur Organisasi</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">Akuntabilitas</h3>
+        <ul class="footer-links">
+          <li><a href="{{ '/reports/' | relative_url }}">Pencatatan Laporan</a></li>
+          <li><a href="{{ '/finances/' | relative_url }}">Laporan Keuangan</a></li>
+          <li><a href="{{ '/about/' | relative_url }}#kontak">Hubungi Sekretariat</a></li>
+          <li><a href="{{ '/feed.xml' | relative_url }}">RSS Feed Artikel</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter-col">
+        <h3 class="footer-heading">Buletin &amp; Pembaruan</h3>
+        <p class="footer-small">Dapatkan ringkasan pengumuman dan laporan triwulanan langsung ke email Anda.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <label for="newsletterEmail" class="sr-only">Alamat Email</label>
+          <input type="email" id="newsletterEmail" name="email" placeholder="nama@email.com" required autocomplete="email">
+          <button type="submit" class="btn btn-primary btn-sm">Langganan</button>
+        </form>
+        <p class="footer-contact-mini">
+          <strong>Email:</strong> {{ site.organization.email }}<br>
+          <strong>Telp:</strong> {{ site.organization.phone }}
+        </p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; {{ 'now' | date: "%Y" }} {{ site.organization.name }}. Seluruh hak cipta dilindungi.</p>
+      <p class="footer-meta">Dibangun dengan Jekyll &amp; GitHub Pages &bull; Terakhir diperbarui {{ 'now' | date: "%d %b %Y" }}</p>
+    </div>
+  </div>
+</footer>
+
+<button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas halaman" title="Kembali ke atas">
+  &#8593;
+</button>

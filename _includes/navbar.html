@@ -1,0 +1,77 @@
+<header class="site-header" id="siteHeader">
+  <a class="skip-link" href="#main-content">Langsung ke konten utama</a>
+
+  <nav class="navbar container" aria-label="Navigasi Utama">
+    <a class="navbar-brand" href="{{ '/' | relative_url }}" aria-label="Beranda {{ site.title }}">
+      <img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="Logo {{ site.organization.short_name }}" class="brand-logo" width="38" height="38">
+      <span class="brand-text">
+        <span class="brand-name">{{ site.organization.name }}</span>
+        <span class="brand-sub">Portal Resmi Organisasi</span>
+      </span>
+    </a>
+
+    <div class="navbar-actions-mobile">
+      <button type="button" class="theme-toggle btn-icon" id="themeToggleMobile" aria-label="Ubah mode tampilan (gelap/terang)" title="Mode Gelap / Terang">
+        <span class="icon-sun" aria-hidden="true">&#9728;</span>
+        <span class="icon-moon" aria-hidden="true">&#9790;</span>
+      </button>
+      <button type="button" class="hamburger" id="navToggle" aria-controls="primaryNav" aria-expanded="false" aria-label="Buka menu navigasi">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <div class="navbar-menu" id="primaryNav">
+      <ul class="nav-list" role="menubar">
+        <li class="nav-item" role="none">
+          <a href="{{ '/' | relative_url }}" class="nav-link {% if page.url == '/' %}active{% endif %}" role="menuitem">Beranda</a>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button type="button" class="nav-link dropdown-toggle {% if page.url contains '/about' or page.url contains '/structure' %}active{% endif %}" aria-expanded="false" aria-haspopup="true">
+            Organisasi
+            <span class="chevron" aria-hidden="true">&#9662;</span>
+          </button>
+          <ul class="dropdown-menu" role="menu">
+            <li role="none"><a href="{{ '/about/' | relative_url }}" class="dropdown-link {% if page.url contains '/about' %}active{% endif %}" role="menuitem">Tentang Kami &amp; Kontak</a></li>
+            <li role="none"><a href="{{ '/structure/' | relative_url }}" class="dropdown-link {% if page.url contains '/structure' %}active{% endif %}" role="menuitem">Struktur Organisasi</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item" role="none">
+          <a href="{{ '/announcements/' | relative_url }}" class="nav-link {% if page.url contains '/announcements' %}active{% endif %}" role="menuitem">
+            Pengumuman
+            <span class="nav-badge" aria-label="Ada pengumuman terbaru">Baru</span>
+          </a>
+        </li>
+
+        <li class="nav-item" role="none">
+          <a href="{{ '/blog/' | relative_url }}" class="nav-link {% if page.url contains '/blog' or page.layout == 'post' %}active{% endif %}" role="menuitem">Blog</a>
+        </li>
+
+        <li class="nav-item has-dropdown" role="none">
+          <button type="button" class="nav-link dropdown-toggle {% if page.url contains '/reports' or page.url contains '/finances' %}active{% endif %}" aria-expanded="false" aria-haspopup="true">
+            Transparansi
+            <span class="chevron" aria-hidden="true">&#9662;</span>
+          </button>
+          <ul class="dropdown-menu" role="menu">
+            <li role="none"><a href="{{ '/reports/' | relative_url }}" class="dropdown-link {% if page.url contains '/reports' %}active{% endif %}" role="menuitem">Pencatatan Laporan</a></li>
+            <li role="none"><a href="{{ '/finances/' | relative_url }}" class="dropdown-link {% if page.url contains '/finances' %}active{% endif %}" role="menuitem">Laporan Keuangan</a></li>
+          </ul>
+        </li>
+      </ul>
+
+      <div class="navbar-cta">
+        <button type="button" class="btn btn-outline btn-sm" id="pwaInstallBtn" hidden aria-label="Pasang aplikasi portal ke perangkat">
+          Install App
+        </button>
+        <button type="button" class="theme-toggle btn-icon" id="themeToggle" aria-label="Ubah mode tampilan (gelap/terang)" title="Mode Gelap / Terang">
+          <span class="icon-sun" aria-hidden="true">&#9728;</span>
+          <span class="icon-moon" aria-hidden="true">&#9790;</span>
+        </button>
+        <a href="{{ '/reports/' | relative_url }}#form-laporan" class="btn btn-primary btn-sm">Catat Laporan</a>
+      </div>
+    </div>
+  </nav>
+</header>
